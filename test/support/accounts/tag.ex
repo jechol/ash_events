@@ -39,6 +39,14 @@ defmodule AshEvents.Accounts.Tag do
       require_atomic? false
       accept []
     end
+
+    action :__input_warning_marker, :boolean do
+      argument :__input_warning_marker, :boolean, public?: false
+
+      run fn input, _context ->
+        {:ok, input.arguments.__input_warning_marker}
+      end
+    end
   end
 
   attributes do

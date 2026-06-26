@@ -16,8 +16,6 @@ defmodule AshEvents.ManageRelationship.HasOneTest do
   alias AshEvents.EventLogs
   alias AshEvents.EventLogs.{EventLog, SystemActor}
 
-  require Ash.Query
-
   @actor %SystemActor{name: "test"}
 
   describe "has_one + :direct_control" do

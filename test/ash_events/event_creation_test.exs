@@ -11,8 +11,6 @@ defmodule AshEvents.EventCreationTest do
   alias AshEvents.Accounts
   alias AshEvents.EventLogs.EventLog
 
-  require Ash.Query
-
   def create_user do
     Accounts.create_user!(
       %{

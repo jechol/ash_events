@@ -15,11 +15,11 @@ defmodule AshEvents.BulkActionsTest do
   test "bulk actions works as expected" do
     result =
       1..2
-      |> Enum.map(fn _i ->
+      |> Enum.map(fn i ->
         %{
-          email: Faker.Internet.email(),
-          given_name: Faker.Person.first_name(),
-          family_name: Faker.Person.last_name(),
+          email: "user-#{i}@example.com",
+          given_name: "Given #{i}",
+          family_name: "Family #{i}",
           hashed_password: "hashed_password_123"
         }
       end)

@@ -26,5 +26,13 @@ defmodule AshEvents.Accounts.Address do
       primary? true
       accept [:street, :city, :state, :zip_code]
     end
+
+    action :__input_warning_marker, :boolean do
+      argument :__input_warning_marker, :boolean, public?: false
+
+      run fn input, _context ->
+        {:ok, input.arguments.__input_warning_marker}
+      end
+    end
   end
 end

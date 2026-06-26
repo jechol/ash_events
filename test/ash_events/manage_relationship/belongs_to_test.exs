@@ -16,8 +16,6 @@ defmodule AshEvents.ManageRelationship.BelongsToTest do
   alias AshEvents.EventLogs
   alias AshEvents.EventLogs.{EventLog, SystemActor}
 
-  require Ash.Query
-
   defp create_user_without_role(attrs \\ %{}) do
     default = %{
       email: "bt-user-#{System.unique_integer([:positive])}@example.com",

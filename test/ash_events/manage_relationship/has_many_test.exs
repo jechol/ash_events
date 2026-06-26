@@ -16,8 +16,6 @@ defmodule AshEvents.ManageRelationship.HasManyTest do
   alias AshEvents.EventLogs
   alias AshEvents.EventLogs.{EventLog, SystemActor}
 
-  require Ash.Query
-
   @actor %SystemActor{name: "test"}
 
   describe "has_many + :create" do

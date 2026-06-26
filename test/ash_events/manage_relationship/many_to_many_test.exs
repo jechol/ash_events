@@ -16,8 +16,6 @@ defmodule AshEvents.ManageRelationship.ManyToManyTest do
   alias AshEvents.EventLogs
   alias AshEvents.EventLogs.{EventLog, SystemActor}
 
-  require Ash.Query
-
   @actor %SystemActor{name: "test"}
 
   defp create_tag(name) do

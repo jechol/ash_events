@@ -145,7 +145,6 @@ defmodule AshEvents.MixProject do
       {:sourceror, "~> 1.7", only: [:dev, :test]},
       {:ash_postgres, "~> 2.0"},
       {:ash_authentication, ">= 4.10.0", only: [:dev, :test]},
-      {:faker, "~> 0.18", only: :test},
       {:ex_check, "~> 0.12", only: [:dev, :test]},
       {:credo, ">= 0.0.0", only: [:dev, :test], runtime: false},
       {:dialyxir, ">= 0.0.0", only: [:dev, :test], runtime: false},
